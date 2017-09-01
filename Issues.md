@@ -1,0 +1,2 @@
+- Poison Totem not working
+- Fall through zeppelin while zoning on the mac client only
