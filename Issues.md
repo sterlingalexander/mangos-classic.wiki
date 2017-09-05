@@ -1,2 +1,4 @@
-- Poison Totem not working
+- Blink and Charge can have character fall through world
+- NPCs flee through building
+- Resolved* Poison Totem not working
 - Fall through zeppelin while zoning on the mac client only
